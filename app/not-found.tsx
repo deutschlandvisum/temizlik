@@ -1,0 +1,1 @@
+import Link from 'next/link';export default function(){return <main className='container-x py-20 text-center'><h1 className='text-4xl font-bold'>Sayfa bulunamadı</h1><p className='mt-3'>Aradığınız içerik taşınmış olabilir.</p><Link className='mt-5 inline-block bg-primary text-white px-4 py-2 rounded' href='/'>Ana Sayfa</Link></main>}

@@ -1,0 +1,2 @@
+import Link from 'next/link'; import { services } from '@/content/data';
+export default function(){return <main className='container-x py-10'><h1 className='text-3xl font-bold mb-6'>Hizmetler</h1><div className='grid md:grid-cols-2 gap-4'>{services.map(s=><Link key={s.slug} href={`/hizmet/${s.slug}`} className='card'><h2 className='font-semibold'>{s.title}</h2><p>{s.summary}</p></Link>)}</div></main>}

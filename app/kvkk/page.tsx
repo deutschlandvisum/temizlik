@@ -1,0 +1,1 @@
+export default function(){return <main className='container-x py-10'><h1 className='text-3xl font-bold'>Kvkk</h1><p className='mt-3'>Bu sayfa şablon içeriktir. Hukuki metinler için uzman onayı gereklidir.</p></main>}

@@ -1,0 +1,2 @@
+import type { MetadataRoute } from 'next'; import { services,districts,blog } from '@/content/data';
+export default function sitemap(): MetadataRoute.Sitemap { const base='https://tertemizantalya.com'; const staticRoutes=['','/hizmetler','/fiyat-hesapla','/kurumsal','/referanslar','/blog','/iletisim']; return [...staticRoutes.map(r=>({url:base+r})),...services.map(s=>({url:`${base}/hizmet/${s.slug}`})),...districts.map(d=>({url:`${base}/ilce/${d}`})),...blog.map(b=>({url:`${base}/blog/${b.slug}`}))]; }
