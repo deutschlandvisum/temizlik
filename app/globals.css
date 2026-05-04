@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-bg text-text antialiased; }
+.container-x { @apply max-w-6xl mx-auto px-4; }
+.card { @apply rounded-2xl border border-slate-200 bg-white p-6 shadow-sm; }
